@@ -19,6 +19,25 @@ Coursework, labs, homework, and challenges for the Data Mining course—covering
 
 ---
 
+## Tech Stack & How to Run
+
+### Tech Stack
+- **Language & Notebooks:** Python 3.10+, Jupyter Notebook / Google Colab
+- **Data Manipulation:** `pandas`, `numpy`
+- **Machine Learning & Association Rules:** `scikit-learn`, `mlxtend`
+- **Graph & Network Analysis:** `networkx`
+- **Visualization:** `matplotlib`, `seaborn`
+
+### Reproducing the Notebooks
+1. Clone the repository and open it in VS Code, JupyterLab, or Google Colab.
+2. Create and activate a Python 3.10+ virtual/conda environment and install the required packages:
+   ```bash
+   pip install pandas numpy scikit-learn matplotlib seaborn mlxtend networkx jupyter
+   ```
+3. Select that environment as the notebook kernel and run each `.ipynb` from its own folder so relative paths to local datasets (`.csv`, `.json`) and helper scripts (`validador_p1.py`, `caja_negra_p2.py`) resolve properly.
+
+---
+
 ## Folder Details
 
 ### [`unit-II/`](./unit-II) — Data Preparation, EDA & Data Geometry
